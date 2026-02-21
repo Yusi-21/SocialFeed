@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "title": "Beautiful sunset today",
+    "body": "Look at the sky colors...",
+    "avatarUrl": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "title": "New coffee masterclass",
+    "body": "Everyone is welcome!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=2"
+  },
+  {
+    "id": 3,
+    "userId": 3,
+    "title": "Walk in the park",
+    "body": "Autumn is in full swing 🍂",
+    "avatarUrl": "https://i.pravatar.cc/150?img=3"
+  },
+  {
+    "id": 4,
+    "userId": 4,
+    "title": "New recipe",
+    "body": "Tried making pasta",
+    "avatarUrl": "https://i.pravatar.cc/150?img=4"
+  },
+  {
+    "id": 5,
+    "userId": 5,
+    "title": "Gym",
+    "body": "First workout this year",
+    "avatarUrl": "https://i.pravatar.cc/150?img=5"
+  }
+]

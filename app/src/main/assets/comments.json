@@ -1,0 +1,11 @@
+[
+  {"postId": 1, "id": 101, "name": "Anna", "body": "Very beautiful! ✨"},
+  {"postId": 1, "id": 102, "name": "Max", "body": "Where was this taken?"},
+  {"postId": 2, "id": 201, "name": "Olga", "body": "I'm signing up!"},
+  {"postId": 2, "id": 202, "name": "Dima", "body": "What time does it start?"},
+  {"postId": 3, "id": 301, "name": "Lena", "body": "So beautiful!"},
+  {"postId": 4, "id": 401, "name": "Peter", "body": "Share the recipe"},
+  {"postId": 4, "id": 402, "name": "Katya", "body": "Looks delicious"},
+  {"postId": 5, "id": 501, "name": "Igor", "body": "Well done!"},
+  {"postId": 5, "id": 502, "name": "Sveta", "body": "I want to start too"}
+]
